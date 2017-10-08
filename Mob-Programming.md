@@ -1,0 +1,80 @@
+# Mob-Programming practive session
+# Roles
+Based on Mob - Programming Game https://github.com/willemlarsen/mobprogrammingrpg
+## Product Owner
+* Make all feature related decisions
+* Explain the implemented feature, use cases etc
+* Answer related questions
+* Make sure the Mob understands the feature right
+
+## 3 to 6 Mobbers
+### Contribute ideas for
+* understanding the goal
+* design
+* the next test
+* the implementation
+* refactoring
+* automation for a repeated task
+* the reasons
+
+### Use different levels of abstractions:
+
+* Tell what to type
+* Communicate the next step at the highest level of abstraction they can successfully implement
+
+### Communicate with the other mobbers
+* Ask questions till you understand
+* Support other people's ideas
+* Amplify the unheard voice
+* Let it be. Observe. Allow things to happen
+
+### Also
+* Find and share relevant information from documentation, from a blog or from a coding forum
+* Celebrate moments of excellence
+
+## Navigator
+### Ask the mob questions:
+#### At the beginning of each round:
+* How can we improve?
+* How can we perform better?
+* What makes us fast?
+* What makes us slow?
+
+#### Any time:
+* is refactoring needed?
+* what to do next?
+* which alternatives do you see?
+* how to do it?
+* what is the next test?
+* what is the easiest implementation?
+* is there a smaller step?
+
+#### Ask questions till you understand the suggestions (what and how) and the reasons (why this and why this way)
+#### Filter the mob's ideas then tell the Driver what to do
+
+## Driver
+* Do what you are told even if you disagree
+* Ask clarifying questions 
+* Ignore a direct instruction from someone who isn't the Navigator
+
+## Scrum Master
+* Moderate retrospectives after each full round
+
+# Rounds
+## 5 minutes / 15 seconds
+## 7 minutes / 20 seconds
+## 10 minutes / 30 seconds
+
+# Katas
+
+## FizzBuzz
+## Hangman https://en.wikipedia.org/wiki/Hangman_(game)
+
+# Open questions
+* Which group size works better?
+* Can we do without navigator splitting its functions between Mob and Driver?
+## Best cycle: 
+* driver -> navigator -> mobber
+* navigator -> driver -> mobber 
+* driver -> mobber -> navigator -> mobber
+
