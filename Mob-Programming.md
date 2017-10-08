@@ -1,4 +1,4 @@
-# Mob-Programming practive session
+# Mob-Programming practice session
 # Roles
 Based on Mob - Programming Game https://github.com/willemlarsen/mobprogrammingrpg
 ## Product Owner
