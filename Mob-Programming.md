@@ -1,4 +1,11 @@
 # Mob-Programming practice session
+
+All work on a single task e.g. a coding kata.
+
+The session consists of 5 to 10 minute long rounds. In each round, somebody is a driver, somebody else is a navigator, all other developers build a mob. There can be dedicated product owner and scrum master. 
+
+Driver and navigator change every round, product owner and scrum master may change after each full round. Full round ends after every mobber has been driver and navigator exactly one time.
+
 # Roles
 (Based on Mob - Programming Game https://github.com/willemlarsen/mobprogrammingrpg)
 
