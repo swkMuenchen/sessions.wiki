@@ -60,11 +60,6 @@ Based on Mob - Programming Game https://github.com/willemlarsen/mobprogrammingrp
 ## Scrum Master
 * Moderate retrospectives after each full round
 
-# Rounds
-## 5 minutes / 15 seconds
-## 7 minutes / 20 seconds
-## 10 minutes / 30 seconds
-
 # Katas
 
 ## FizzBuzz
@@ -73,6 +68,10 @@ Based on Mob - Programming Game https://github.com/willemlarsen/mobprogrammingrp
 # Open questions
 * Which group size works better?
 * Can we do without navigator splitting its functions between Mob and Driver?
+## Best round duration
+* 5 minutes / 15 seconds pause
+* 7 minutes / 20 seconds pause
+* 10 minutes / 30 seconds pause
 ## Best cycle: 
 * driver -> navigator -> mobber
 * navigator -> driver -> mobber 
