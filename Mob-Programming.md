@@ -71,7 +71,8 @@ Driver and navigator change every round, product owner and scrum master may chan
 # Katas
 
 ## FizzBuzz
-## Hangman https://en.wikipedia.org/wiki/Hangman_(game)
+## Hangman 
+https://en.wikipedia.org/wiki/Hangman_(game)
 
 # Open questions
 * Which group size works better?
