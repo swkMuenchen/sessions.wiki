@@ -16,6 +16,12 @@ Driver and navigator change every round, product owner and scrum master may chan
 * Make sure the Mob understands the feature right
 
 ## 3 to 6 Mobbers
+### Communicate with the other mobbers
+* Ask questions till you understand so that you can contribute
+* Support other people's ideas
+* Amplify the unheard voice
+* Let it be. Observe. Allow things to happen
+
 ### Contribute ideas for
 * understanding the goal
 * design
@@ -30,11 +36,6 @@ Driver and navigator change every round, product owner and scrum master may chan
 * Tell what to type
 * Communicate the next step at the highest level of abstraction they can successfully implement
 
-### Communicate with the other mobbers
-* Ask questions till you understand
-* Support other people's ideas
-* Amplify the unheard voice
-* Let it be. Observe. Allow things to happen
 
 ### Also
 * Find and share relevant information from documentation, from a blog or from a coding forum
