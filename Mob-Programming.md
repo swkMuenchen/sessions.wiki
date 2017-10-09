@@ -22,14 +22,15 @@ Driver and navigator change every round, product owner and scrum master may chan
 * Amplify the unheard voice
 * Let it be. Observe. Allow things to happen
 
-### Contribute ideas for
+### Contribute ideas about
 * understanding the goal
 * design
 * the next test
 * the implementation
 * refactoring
 * automation for a repeated task
-* the reasons
+* the reasons.
+* Find and share relevant information from documentation, from a blog or from a coding forum
 
 ### Use different levels of abstractions:
 
@@ -38,7 +39,6 @@ Driver and navigator change every round, product owner and scrum master may chan
 
 
 ### Also
-* Find and share relevant information from documentation, from a blog or from a coding forum
 * Celebrate moments of excellence
 
 ## Navigator
