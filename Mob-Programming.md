@@ -1,3 +1,5 @@
+“All the brilliant people working on the same thing, at the same time, in the same space, and on the same computer”
+
 # Mob-Programming practice session
 
 All work on a single task e.g. a coding kata.
@@ -15,12 +17,7 @@ Driver and navigator change every round, product owner and scrum master may chan
 * Make any feature related decisions
 * Make sure the Mob understands the feature right
 
-## 3 to 6 Mobbers
-### Communicate with the other mobbers
-* Ask questions till you understand so that you can contribute
-* Support other people's ideas
-* Amplify the unheard voice
-* Let it be. Observe. Allow things to happen
+## 3 to 8 Mobbers
 
 ### Contribute ideas about
 * understanding the goal
@@ -37,6 +34,11 @@ Driver and navigator change every round, product owner and scrum master may chan
 * Tell what to type
 * Communicate the next step at the highest level of abstraction they can successfully implement
 
+### Communicate with the other mobbers
+* Ask questions till you understand so that you can contribute
+* Support other people's ideas
+* Amplify the unheard voice
+* Let it be. Observe. Allow things to happen
 
 ### Also
 * Celebrate moments of excellence
@@ -67,17 +69,19 @@ Driver and navigator change every round, product owner and scrum master may chan
 * Ignore a direct instruction from someone who isn't the Navigator
 
 ## Scrum Master
-* Moderate retrospectives after each full round
+* Moderate retrospectives
 
 # Katas
 
 ## FizzBuzz
 ## Hangman 
 https://en.wikipedia.org/wiki/Hangman_(game)
+## Ant colony
+https://github.com/sebastianbenz/ant-colony
 
 # Open questions
-* Which group size works better?
-* Can we do without navigator splitting its functions between Mob and Driver?
+Which kind of retrospektive we can try and how often?
+
 ## Best round duration
 * 5 minutes / 15 seconds pause
 * 7 minutes / 20 seconds pause
