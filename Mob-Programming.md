@@ -11,12 +11,6 @@ Driver and navigator change every round, product owner and scrum master may chan
 # Roles
 (Based on Mob - Programming Game https://github.com/willemlarsen/mobprogrammingrpg)
 
-## Product Owner
-* Explain the implemented feature, use cases etc
-* Answer related questions
-* Make any feature related decisions
-* Make sure the Mob understands the feature right
-
 ## 3 to 8 Mobbers
 
 ### Contribute ideas about
@@ -70,6 +64,12 @@ Driver and navigator change every round, product owner and scrum master may chan
 
 ## Scrum Master
 * Moderate retrospectives
+
+## Product Owner
+* Explain the implemented feature, use cases etc
+* Answer related questions
+* Make any feature related decisions
+* Make sure the Mob understands the feature right
 
 # Katas
 
