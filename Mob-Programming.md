@@ -6,7 +6,9 @@ All work on a single task e.g. a coding kata.
 
 The session consists of 5 to 10 minute long rounds. In each round, somebody is a driver, somebody else is a navigator, all other developers build a mob. There can be dedicated product owner and scrum master. 
 
-Driver and navigator change every round, product owner and scrum master may change after each full round. Full round ends after every mobber has been driver and navigator exactly one time.
+Driver and navigator change every round, product owner and scrum master may change after each full round. Full round ends after every mobber has been driver and moderator exactly one time.
+
+Driver and navigator should always come from the mob. The same person should not be driver and navigator in two successive rounds.
 
 # Roles
 (Based on Mob - Programming Game https://github.com/willemlarsen/mobprogrammingrpg)
@@ -29,13 +31,13 @@ Driver and navigator change every round, product owner and scrum master may chan
 * Communicate the next step at the highest level of abstraction they can successfully implement
 
 ### Communicate with the other mobbers
-* Ask questions till you understand so that you can contribute
-* Support other people's ideas
-* Amplify the unheard voice
-* Let it be. Observe. Allow things to happen
+* Ask questions till you understand so that you can contribute,
+* Support other people's ideas,
+* Amplify the unheard voice,
+* Let it be. Observe. Allow things to happen.
 
 ### Also
-* Celebrate moments of excellence
+* Celebrate moments of excellence 
 
 ## Navigator
 ### Ask the mob questions:
@@ -54,13 +56,14 @@ Driver and navigator change every round, product owner and scrum master may chan
 * what is the easiest implementation?
 * is there a smaller step?
 
-#### Ask questions till you understand the suggestions (what and how) and the reasons (why this and why this way)
-#### Filter the mob's ideas then tell the Driver what to do
+#### Ask questions till you understand the suggestions (what and how) and the reasons (why this and why this way).
+#### In case of alternative suggestions, decide which ideas suggested by the mob should be implemented by the driver.
 
 ## Driver
-* Do what you are told even if you disagree
-* Ask clarifying questions 
-* Ignore a direct instruction from someone who isn't the Navigator
+* Ask clarifying questions.
+* Wait until all ideas have been expressed,
+* Wait for navigator's decision if there are any alternatives.
+* Do what you are told even if you disagree.
 
 ## Scrum Master
 * Moderate retrospectives
@@ -80,14 +83,17 @@ https://en.wikipedia.org/wiki/Hangman_(game)
 https://github.com/sebastianbenz/ant-colony
 
 # Open questions
-Which kind of retrospektive we can try and how often?
+## Can the mob function without a navigator
+* if it is small enough
+* if people know each other well enough
+
+## Which kind of retrospective we can try and how often?
+* after each
+* after each 2 rounds
+* after each 3 rounds
+* after a full round
 
 ## Best round duration
 * 5 minutes / 15 seconds pause
 * 7 minutes / 20 seconds pause
-* 10 minutes / 30 seconds pause
-## Best cycle: 
-* driver -> navigator -> mobber
-* navigator -> driver -> mobber 
-* driver -> mobber -> navigator -> mobber
 
