@@ -13,15 +13,14 @@ Driver and navigator change every round. They always come from the mob, the same
 
 ## 3 to 8 Mobbers
 
-### Contribute ideas about
+### Contribute and explain ideas related to
 * understanding the goal
 * design
 * the next test
 * the implementation
 * refactoring
 * automation for a repeated task
-* the reasons.
-* Find and share relevant information from documentation, from a blog or from a coding forum
+* Find and share relevant information from documentation, from a blog or from a coding forum.
 
 ### Use different levels of abstractions:
 
