@@ -4,7 +4,7 @@
 
 All work on a single task e.g. a coding kata.
 
-The session consists of 5 to 10 minute long rounds. In each round, somebody is a driver, somebody else is a navigator, all other developers build a mob. There can be dedicated product owner and scrum master. 
+The session consists of 7 minute long rounds. In each round, somebody is a driver, somebody else is a navigator, all other developers build a mob. There can be dedicated product owner and scrum master. 
 
 Driver and navigator change every round. They always come from the mob, the same person should not be driver and navigator in two successive rounds. product owner and scrum master may change after each full round. Full round ends after every mobber has been driver and moderator exactly one time. product owner and scrum master may change after each full round. Full round ends after every mobber has been driver and moderator exactly one time.
 
@@ -13,17 +13,24 @@ Driver and navigator change every round. They always come from the mob, the same
 
 ## 3 to 8 Mobbers
 
-### Contribute and explain ideas related to
-* understanding the goal
-* design
-* the next test
-* the implementation
-* refactoring
-* automation for a repeated task
-* Find and share relevant information from documentation, from a blog or from a coding forum.
+### Think and speak about
+* how to improve?
+* how to perform better?
+* what makes us fast?
+* what makes us slow?
+* what to do next?
+* is refactoring needed?
+* which alternatives are there?
+* what is the next test?
+* what is the easiest implementation?
+* is there a smaller step?
+
+### Find and share relevant information 
+* from documentation, 
+* from a blog or 
+* from a coding forum.
 
 ### Use different levels of abstractions:
-
 * Tell what to type
 * Communicate the next step at the highest level of abstraction they can successfully implement
 
@@ -37,39 +44,25 @@ Driver and navigator change every round. They always come from the mob, the same
 * Celebrate moments of excellence 
 
 ## Navigator
-### Ask the mob questions:
-#### At the beginning of each round:
-* How can we improve?
-* How can we perform better?
-* What makes us fast?
-* What makes us slow?
-
-#### Any time:
-* is refactoring needed?
-* what to do next?
-* which alternatives do you see?
-* how to do it?
-* what is the next test?
-* what is the easiest implementation?
-* is there a smaller step?
-
-#### Ask questions till you understand the suggestions (what and how) and the reasons (why this and why this way).
-#### In case of alternative suggestions, decide which ideas suggested by the mob should be implemented by the driver.
+* Moderates the discussion
+* Lets every mobber contribute his ideas
+* Asks questions till you understand the suggestions (what and how) and the reasons (why this and why this way).
+* In case of alternative suggestions, decides which ideas suggested by the mob should be implemented by the driver.
 
 ## Driver
-* Ask clarifying questions.
-* Wait until all ideas have been expressed,
-* Wait for navigator's decision if there are any alternatives.
-* Do what you are told even if you disagree.
+* Asks clarifying questions.
+* Waits until all ideas have been expressed,
+* Waits for navigator's decision if there are any alternatives.
+* Does what you are told even if you disagree.
 
 ## Scrum Master
-* Moderate retrospectives
+* Moderates retrospectives
 
 ## Product Owner
-* Explain the implemented feature, use cases etc
-* Answer related questions
-* Make any feature related decisions
-* Make sure the Mob understands the feature right
+* Explains the implemented feature, use cases etc
+* Answers related questions
+* Makes any feature related decisions
+* Makes sure the Mob understands the feature right
 
 # Katas
 
