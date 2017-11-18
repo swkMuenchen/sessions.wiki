@@ -77,6 +77,10 @@ https://github.com/sebastianbenz/ant-colony
 * if it is small enough
 * if people know each other well enough
 
+## How discussion and some design upfront helps to build up common understanding
+* Does a test list or list of scenarios help?
+* How much of design can be discussed in advance or rather emerge from test and refactoring?
+
 ## Which kind of retrospective we can try and how often?
 * after each
 * after each 2 rounds
