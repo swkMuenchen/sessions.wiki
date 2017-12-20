@@ -48,8 +48,9 @@ All work on a single task e.g. a coding kata.
 ## Driver
 * Asks clarifying questions.
 * Waits until all ideas have been expressed,
+* Writes down all alternative suggestions to simplify decision making by group,
 * Waits for navigator's decision if there are any alternatives.
-* Does what you are told even if you disagree.
+* Does what he/she is told even if disagrees.
 
 ## Scrum Master
 * Moderates retrospectives
@@ -60,9 +61,11 @@ All work on a single task e.g. a coding kata.
 * Makes any feature related decisions
 * Makes sure the Mob understands the feature right
 
-The session consists of 7 minute long rounds. In each round, somebody is a driver, somebody else is a navigator, all other developers build a mob. There can be dedicated product owner and scrum master. 
+The session consists of 7 minute long rounds. In each round, somebody is a driver, somebody else is a navigator, all other developers build a mob. There can be dedicated product owner and scrum master.
 
 Driver and navigator change every round. They always come from the mob, the same person should not be driver and navigator in two successive rounds. product owner and scrum master may change after each full round. Full round ends after every mobber has been driver and moderator exactly one time. product owner and scrum master may change after each full round. Full round ends after every mobber has been driver and moderator exactly one time.
+
+Any time the group can decide to hold on the clock to have a discussion. During the discussion nobody is a driver and nobody can type but everyone can contribute ideas.
 
 # Open questions
 ## What should be discussed before writing code?
