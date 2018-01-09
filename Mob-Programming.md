@@ -52,9 +52,6 @@ All work on a single task e.g. a coding kata.
 * Waits for navigator's decision if there are any alternatives.
 * Does what he/she is told even if disagrees.
 
-## Scrum Master
-* Moderates retrospectives
-
 ## Product Owner
 * Explains the implemented feature, use cases etc
 * Answers related questions
@@ -65,7 +62,14 @@ The session consists of 7 minute long rounds. In each round, somebody is a drive
 
 Driver and navigator change every round. They always come from the mob, the same person should not be driver and navigator in two successive rounds. product owner and scrum master may change after each full round. Full round ends after every mobber has been driver and moderator exactly one time. product owner and scrum master may change after each full round. Full round ends after every mobber has been driver and moderator exactly one time.
 
-Any time the group can decide to hold on the clock to have a discussion. During the discussion nobody is a driver and nobody can type at the central computer, but everyone can contribute ideas.
+Any time the group can decide to hold on the clock to have a discussion or a retrospective. During the discussion nobody is a driver and nobody can type at the central computer, but everyone can contribute ideas.
+ 
+During the  moderated by a Scrum Master retrospective the group can discuss e.g.
+
+* how to improve? 
+* how to perform better? 
+* what makes it fast? 
+* what makes it slow? 
 
 # Open questions
 ## What should be discussed before writing code?
