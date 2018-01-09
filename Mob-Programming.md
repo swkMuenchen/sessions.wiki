@@ -7,7 +7,7 @@ All work on a single task e.g. a coding kata.
 # Roles
 (Based on Mob - Programming Game https://github.com/willemlarsen/mobprogrammingrpg)
 
-## 3 to 8 Mobbers
+## 3 to 6 Mobbers
 
 ### Think and speak about
 * how to improve?
@@ -65,7 +65,7 @@ The session consists of 7 minute long rounds. In each round, somebody is a drive
 
 Driver and navigator change every round. They always come from the mob, the same person should not be driver and navigator in two successive rounds. product owner and scrum master may change after each full round. Full round ends after every mobber has been driver and moderator exactly one time. product owner and scrum master may change after each full round. Full round ends after every mobber has been driver and moderator exactly one time.
 
-Any time the group can decide to hold on the clock to have a discussion. During the discussion nobody is a driver and nobody can type but everyone can contribute ideas.
+Any time the group can decide to hold on the clock to have a discussion. During the discussion nobody is a driver and nobody can type at the central computer, but everyone can contribute ideas.
 
 # Open questions
 ## What should be discussed before writing code?
