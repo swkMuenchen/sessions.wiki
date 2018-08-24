@@ -14,6 +14,8 @@ All the brilliant people working on the same thing, at the same time, in the sam
 
 # Roles
 
+3 to 6 people
+
 * Driver
 * Navigator
 * Mob
@@ -52,11 +54,11 @@ All the brilliant people working on the same thing, at the same time, in the sam
 
 # Time-Keeping
 
-* Driver and navigator can not be neighbours
 * The whole room rotates places clockwise every 7 minutes.
 * [Online timer](http://www.online-stopwatch.com/full-screen-interval-timer/?c=bbj38nwt8)
 * The person sitting in front of the laptop is now the new Driver
 * The person sitting on the former Navigator's seat is the new Navigator
+* Driver and navigator are not neighbours
 
 
 ----
