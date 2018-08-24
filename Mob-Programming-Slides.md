@@ -1,6 +1,7 @@
 # Mob-Programming coding dojo
 
 [Munich Software Craft Community](https://www.meetup.com/munich-software-craft-community/)
+
 [Munich Lambda](https://www.meetup.com/Munich-Lambda/)
 
 ---
