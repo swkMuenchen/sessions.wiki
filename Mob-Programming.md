@@ -6,7 +6,7 @@
 
 ----
 
-The session has many 7-minute long coding rounds. In each round, there are one driver, one navigator and the mob of other developers. Driver and navigator change every round. They always come from the mob, the same person should not be driver or navigator in two successive rounds. 
+The session has many 7-minute long coding rounds. In each round, there are one driver, one navigator and the mob of other developers. Driver and navigator change every round. They always come from the mob. Nobody can be both driver and navigator in two successive rounds. 
 
 ----
 
